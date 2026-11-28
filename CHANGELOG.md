@@ -2,6 +2,13 @@
 
 Formato [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y versionado semántico.
 
+## [1.4.2] - 2026-11-28
+
+### Cambiado
+- **Licencia:** el proyecto pasa de MIT a **licencia propietaria, todos los derechos reservados**. Se permite usar la aplicación publicada para aprender (uso personal y no comercial) y consultar el código. Copiar, redistribuir, modificar, crear obras derivadas o presentarlo como propio requiere autorización por escrito. Los componentes de terceros (Lucide, Pin UI y Simple Icons) conservan su licencia. Las versiones hasta la 1.4.1 se publicaron con licencia MIT.
+- **Contribuciones:** `CONTRIBUTING.md` deja claro que no se aceptan contribuciones externas. Las pull requests de terceros se cierran sin revisarlas ni ejecutar sus workflows.
+- «Acerca de», README (insignia y sección de licencia) y `package.json` reflejan la licencia nueva.
+
 ## [1.4.1] - 2026-11-25
 
 ### Corregido
