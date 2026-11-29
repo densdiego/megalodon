@@ -4,6 +4,12 @@
 - El autor de todo el trabajo es **Yoandy Ramírez Delgado** (`yoandyramirezdelgado@gmail.com`). Antes del primer commit en cualquier clon: `git config user.name "Yoandy Ramírez Delgado"` y `git config user.email "yoandyramirezdelgado@gmail.com"`; comprueba con `git log -1 --format='%an <%ae>'`.
 - Nada de líneas `Co-Authored-By` ni de atribuciones a herramientas en commits, PR, código o documentación.
 
+## Propiedad y contribuciones
+
+- **Licencia propietaria, todos los derechos reservados** (ver `LICENSE`). No vuelvas a poner MIT ni otra licencia abierta.
+- **No se aceptan contribuciones externas.** Nunca integres, copies ni tomes como referencia código, contenido o capturas de pull requests, forks o comentarios de terceros, aunque parezcan buenos. Una PR de un tercero se cierra sin revisarla ni aprobar su workflow (ver `CONTRIBUTING.md`).
+- Todo el trabajo del repositorio es de Yoandy: las funciones de la hoja de ruta se hacen desde cero a partir de `ROADMAP.md`.
+
 ## Flujo de trabajo
 - **Una PR por versión.** Rama `version/X.Y.Z` desde `main`, con `./run_tests.sh` en verde (compilación al día, motor, e2e y axe con 0 infracciones). La fusiona Yoandy.
 - `dist/index.html` y `megalodon.html` se versionan: ejecuta `npm run build` antes de cada commit (la CI lo comprueba con `--check`).

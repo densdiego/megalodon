@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img alt="Licencia MIT" src="https://img.shields.io/badge/LICENCIA-MIT-4169A1?style=flat"/></a>
+  <a href="LICENSE"><img alt="Licencia: todos los derechos reservados" src="https://img.shields.io/badge/LICENCIA-todos%20los%20derechos%20reservados-4169A1?style=flat"/></a>
   <img alt="Versión 1.4.1" src="https://img.shields.io/badge/versi%C3%B3n-1.4.1-3B8BFF?style=flat"/>
   <img alt="Filtros de Wireshark 4.x" src="https://img.shields.io/badge/filtros-Wireshark%204.x-1679A7?style=flat"/>
   <img alt="Ruta eWPT" src="https://img.shields.io/badge/ruta-eWPT-E07B39?style=flat"/>
@@ -95,7 +95,7 @@ Son **32 lecciones y 58 retos** que se comprueban contra los paquetes al instant
   </tbody>
   <tfoot>
     <tr>
-      <td colspan="2"><code>version: 1.3.2&nbsp;&nbsp;·&nbsp;&nbsp;filtros: Wireshark 4.x&nbsp;&nbsp;·&nbsp;&nbsp;pruebas: 38 ok&nbsp;&nbsp;·&nbsp;&nbsp;licencia: MIT</code></td>
+      <td colspan="2"><code>version: 1.3.2&nbsp;&nbsp;·&nbsp;&nbsp;filtros: Wireshark 4.x&nbsp;&nbsp;·&nbsp;&nbsp;pruebas: 38 ok&nbsp;&nbsp;·&nbsp;&nbsp;licencia: propietaria</code></td>
     </tr>
   </tfoot>
 </table>
@@ -462,7 +462,11 @@ megalodon/
 
 ## <img src="docs/assets/icons/scale.svg" width="20" height="20" valign="middle"/> Licencia
 
-Distribuido bajo licencia [MIT](LICENSE) · © 2026 Yoandy Ramírez Delgado.
+© 2026 Yoandy Ramírez Delgado. **Todos los derechos reservados** ([licencia](LICENSE)).
+
+- Puedes usar la aplicación publicada para aprender, de forma personal y sin fines comerciales, y consultar el código.
+- Copiar, redistribuir, modificar, crear obras derivadas, usarlo con fines comerciales o presentarlo como propio requiere autorización previa y por escrito.
+- **No se aceptan contribuciones externas** ([CONTRIBUTING.md](CONTRIBUTING.md)): las pull requests de terceros se cierran sin revisarlas.
 
 Megalodon es un proyecto independiente, sin relación con la Wireshark Foundation ni con INE/eLearnSecurity (eWPT). Wireshark es una marca de la Wireshark Foundation. El contenido es de redacción propia y se apoya en la [documentación pública de Wireshark](https://www.wireshark.org/docs/).
 

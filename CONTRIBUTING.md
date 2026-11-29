@@ -1,8 +1,15 @@
-# Contribuir
+# Contribuciones
 
-1. Crea una rama desde `main`.
-2. Cambia `src/` (nunca `dist/` a mano) y ejecuta `npm run build`.
-3. Pasa `./run_tests.sh`: motor, e2e y axe con 0 infracciones.
-4. Abre una PR con qué cambia, por qué y capturas si toca la interfaz.
+**Megalodon no acepta contribuciones externas.**
 
-El contenido debe ser de redacción propia. Las capturas, sintéticas y con direcciones y dominios de laboratorio.
+Es un proyecto personal: lo diseña, lo escribe y lo mantiene solo [Yoandy Ramírez Delgado](https://github.com/heindall92), incluidas las funciones de la hoja de ruta ([ROADMAP.md](ROADMAP.md)).
+
+- **Pull requests de terceros:** se cierran sin revisarlas, sin ejecutar sus workflows y sin integrar nada de su contenido.
+- **Ideas o propuestas:** no hace falta enviarlas. La hoja de ruta la decide el autor.
+- **Vulnerabilidades:** sí se agradecen. Sigue [SECURITY.md](SECURITY.md) y no las publiques hasta que haya solución.
+
+El código, el contenido y el diseño están protegidos: consulta la [licencia](LICENSE) antes de reutilizar cualquier parte.
+
+---
+
+**External contributions are not accepted.** Third-party pull requests are closed without review. Security reports are welcome through [SECURITY.md](SECURITY.md). See the [licence](LICENSE).
